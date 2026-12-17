@@ -54,6 +54,8 @@ Mulai dari titik masuk, lalu ikuti data yang bisa dikendalikan pengguna sampai k
 
 Periksa hanya area yang relevan dengan target, dan catat mana yang tidak diperiksa.
 
+Untuk project Laravel, lengkapi tabel di atas dengan `references/laravel-checklist.md` di folder skill ini. Cek dulu versi Laravel-nya, karena sebagian saran hanya berlaku untuk versi tertentu.
+
 Batasan saat memeriksa:
 
 - Jangan mencoba celah ke staging, production, atau layanan luar. Pembuktian cukup dengan membaca alurnya atau reproduksi lokal dengan data buatan di luar repo.

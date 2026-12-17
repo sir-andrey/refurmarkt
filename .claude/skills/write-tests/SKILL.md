@@ -19,6 +19,7 @@ Kalau project ini punya folder `docs/`, jadikan itu referensi utama sebelum masu
 - Kode yang mau dites belum ada → `new-feature`.
 - Test yang ada gagal, atau perilakunya sudah diketahui salah → `fix-bug`.
 - Perilakunya ingin diubah, atau kodenya harus diubah supaya bisa dites → `update-feature`.
+- Yang diminta skenario uji manual untuk QA, bukan test di kode → `qa-test`.
 
 Kalau ditolak, sebutkan alasannya dan skill yang tepat, lalu berhenti tanpa mengubah file. Kalau skill itu belum tersedia, katakan begitu dan tanyakan apakah mau dikerjakan tanpa skill. Kalau permintaannya campuran, misalnya "tulis test sekalian ubah batasnya", pisahkan dan tanyakan mana yang dikerjakan dulu.
 
@@ -44,6 +45,7 @@ Buat todo list berisi kasus yang akan dites dan update statusnya saat berjalan. 
 - Tentukan perilaku yang **seharusnya** dari nama, komentar, dokumentasi, dan pemakaiannya, bukan hanya dari hasil kode sekarang. Test yang sekadar menyalin hasil kode akan ikut mengunci bug-nya.
 - Daftar kasusnya: alur normal, batas (tepat di batas, sedikit di bawah, sedikit di atas), input kosong atau tidak valid, dan akses yang ditolak, sejauh relevan.
 - Jalankan test yang ada sebagai baseline.
+- Untuk project Laravel, lihat `references/laravel-testing.md` di folder skill ini untuk pola factory, login, assert, dan fake.
 
 ## 4. Eksekusi
 

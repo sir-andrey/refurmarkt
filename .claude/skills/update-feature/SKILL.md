@@ -68,6 +68,8 @@ Batas scope:
 - Seluruh test dijalankan. Kalau ada yang gagal, bandingkan dengan baseline.
 - Formatter dijalankan pada file yang diubah.
 - Cari sekali lagi nilai atau nama lama untuk memastikan tidak ada yang tertinggal.
+- Kalau project memakainya, jalankan juga analisis statis (PHPStan atau Larastan) pada file yang diubah. Migration baru dicek dulu dengan `php artisan migrate --pretend`.
+- Kalau perubahan menyentuh login, izin akses, pembayaran, upload, atau data pribadi, baca ulang diff-nya dengan sudut pandang `security-audit`: siapa yang bisa memanggilnya, dan apa yang bisa ia dapat.
 - Baca ulang `git diff`: setiap perubahan bisa dikaitkan dengan yang disepakati.
 
 ## 6. Penutup
